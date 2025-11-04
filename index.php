@@ -73,6 +73,8 @@ $remaining = $MAX_ATTEMPTS - count($_SESSION['attempts']);
   .container {
     color: blue;
     border: red solid 5px;
+    margin: 10px;
+    padding: 10px;
   }
 </style>
 </head>
