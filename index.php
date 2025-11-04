@@ -69,6 +69,12 @@ $remaining = $MAX_ATTEMPTS - count($_SESSION['attempts']);
 <head>
 <meta charset="utf-8">
 <title>Mastermind Numérico</title>
+<style>
+  .container {
+    color: blue;
+    border: red solid 5px;
+  }
+</style>
 </head>
 <body>
 
