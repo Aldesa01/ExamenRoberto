@@ -1,0 +1,1 @@
+Es muy simple, nosotros tendremos que introducir un número de tres cifras y una evz lo hayamos introducido le daremos al boton que salga por pantalla. Tenemos un total de 10 intentos.
